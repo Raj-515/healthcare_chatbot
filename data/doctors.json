@@ -1,0 +1,84 @@
+{
+  "doctors": [
+    {
+      "id": "D001",
+      "name": "Dr. Emily Carter",
+      "specialization": "General Practitioner",
+      "experience_years": 12,
+      "available_days": ["Monday", "Wednesday", "Friday"],
+      "available_slots": ["09:00 AM", "10:00 AM", "11:00 AM", "02:00 PM", "03:00 PM", "04:00 PM"],
+      "consultation_fee": 85,
+      "rating": 4.7
+    },
+    {
+      "id": "D002",
+      "name": "Dr. James Whitfield",
+      "specialization": "Cardiologist",
+      "experience_years": 18,
+      "available_days": ["Tuesday", "Thursday", "Saturday"],
+      "available_slots": ["10:00 AM", "11:00 AM", "12:00 PM", "03:00 PM", "04:00 PM"],
+      "consultation_fee": 200,
+      "rating": 4.9
+    },
+    {
+      "id": "D003",
+      "name": "Dr. Priya Kapoor",
+      "specialization": "Dermatologist",
+      "experience_years": 8,
+      "available_days": ["Monday", "Tuesday", "Thursday"],
+      "available_slots": ["09:00 AM", "10:00 AM", "11:00 AM", "02:00 PM", "03:00 PM"],
+      "consultation_fee": 150,
+      "rating": 4.5
+    },
+    {
+      "id": "D004",
+      "name": "Dr. Oliver Hammond",
+      "specialization": "Orthopaedic Surgeon",
+      "experience_years": 15,
+      "available_days": ["Wednesday", "Friday", "Saturday"],
+      "available_slots": ["10:00 AM", "11:00 AM", "02:00 PM", "03:00 PM", "04:00 PM"],
+      "consultation_fee": 250,
+      "rating": 4.8
+    },
+    {
+      "id": "D005",
+      "name": "Dr. Sarah Mitchell",
+      "specialization": "Paediatrician",
+      "experience_years": 10,
+      "available_days": ["Monday", "Wednesday", "Friday", "Saturday"],
+      "available_slots": ["09:00 AM", "10:00 AM", "11:00 AM", "12:00 PM", "02:00 PM", "03:00 PM"],
+      "consultation_fee": 120,
+      "rating": 4.6
+    },
+    {
+      "id": "D006",
+      "name": "Dr. Aiden O'Brien",
+      "specialization": "ENT Specialist",
+      "experience_years": 11,
+      "available_days": ["Tuesday", "Thursday", "Saturday"],
+      "available_slots": ["09:00 AM", "10:00 AM", "11:00 AM", "03:00 PM", "04:00 PM"],
+      "consultation_fee": 130,
+      "rating": 4.4
+    },
+    {
+      "id": "D007",
+      "name": "Dr. Charlotte Evans",
+      "specialization": "Gynaecologist",
+      "experience_years": 14,
+      "available_days": ["Monday", "Wednesday", "Thursday"],
+      "available_slots": ["10:00 AM", "11:00 AM", "02:00 PM", "03:00 PM", "04:00 PM"],
+      "consultation_fee": 180,
+      "rating": 4.8
+    },
+    {
+      "id": "D008",
+      "name": "Dr. William Chen",
+      "specialization": "Neurologist",
+      "experience_years": 20,
+      "available_days": ["Tuesday", "Friday", "Saturday"],
+      "available_slots": ["10:00 AM", "11:00 AM", "12:00 PM", "03:00 PM"],
+      "consultation_fee": 275,
+      "rating": 4.9
+    }
+  ]
+}

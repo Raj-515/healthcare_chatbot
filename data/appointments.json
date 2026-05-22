@@ -1,0 +1,52 @@
+{
+  "appointments": [
+    {
+      "appointment_id": "APT001",
+      "patient_name": "Thomas Wright",
+      "patient_phone": "07421893456",
+      "doctor_id": "D001",
+      "doctor_name": "Dr. Emily Carter",
+      "specialization": "General Practitioner",
+      "date": "2026-05-21",
+      "time_slot": "10:00 AM",
+      "reason": "Persistent cough and sore throat",
+      "status": "Cancelled"
+    },
+    {
+      "appointment_id": "APT0611",
+      "patient_name": "James Wilson",
+      "patient_phone": "07456789123",
+      "doctor_id": "D002",
+      "doctor_name": "Dr. James Whitfield",
+      "specialization": "Cardiologist",
+      "date": "next Tuesday's date",
+      "time_slot": "10:00 AM",
+      "reason": "Recurring headaches and dizziness",
+      "status": "Confirmed"
+    },
+    {
+      "appointment_id": "APT4971",
+      "patient_name": "Sarah Jones",
+      "patient_phone": "07598765432",
+      "doctor_id": "D008",
+      "doctor_name": "Dr. William Chen",
+      "specialization": "Neurologist",
+      "date": "this Friday's date",
+      "time_slot": "11:00 AM",
+      "reason": "Recurring migraines",
+      "status": "Confirmed"
+    },
+    {
+      "appointment_id": "APT5367",
+      "patient_name": "Emma Thompson",
+      "patient_phone": "07891234567",
+      "doctor_id": "D002",
+      "doctor_name": "Dr. James Whitfield",
+      "specialization": "Cardiologist",
+      "date": "2026-05-26",
+      "time_slot": "11:00 AM",
+      "reason": "Chest tightness",
+      "status": "Confirmed"
+    }
+  ]
+}
